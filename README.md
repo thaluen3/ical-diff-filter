@@ -1,0 +1,1 @@
+Downloads an iCal feed from an HTTP URL, filters events matching diff stat windows, sorts entries deterministically, and prints plain text lines.
