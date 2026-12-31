@@ -1,0 +1,10 @@
+.mypy_cache/
+__pycache__/
+.vscode/
+.env.local
+tmp/
+*.bak
+out/
+target/
+.obsidian/workspace.json
+.DS_Store
